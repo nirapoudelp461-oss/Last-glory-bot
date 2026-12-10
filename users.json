@@ -1,0 +1,523 @@
+{
+  "Shappno": {
+    "password": "0ffe1abd1a08215353c233d6e009613e95eec4253832a761af28ff37ac5a150c",
+    "credits": 396,
+    "created": 1791717724.2486522,
+    "guilds": [
+      {
+        "guild_id": "3105581906",
+        "count": 4,
+        "region": "BD",
+        "at": 1791717910.1668506,
+        "clan_id": "3105581906"
+      }
+    ]
+  },
+  "bijoy": {
+    "password": "7ff9db95f5fad7abe8c63ee47c094a1df09a15ffa2410ea53078a62e0cb3b985",
+    "credits": 48,
+    "created": 1792655978.8906128,
+    "guilds": [
+      {
+        "guild_id": "3101807266",
+        "guild_name": "",
+        "count": 4,
+        "region": "BD",
+        "at": 1794240097.442974,
+        "clan_id": "3101807266"
+      },
+      {
+        "guild_id": "3105992184",
+        "guild_name": "",
+        "count": 4,
+        "region": "BD",
+        "at": 1794249030.6051762,
+        "clan_id": "3105992184"
+      },
+      {
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795079491.8103564,
+        "guild_id": "3105995151"
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795097196.011696
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795596032.8936622
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795600978.6790767
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795678681.0431452
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795681628.2394614
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795697907.4700515
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795703335.8005505
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795706791.1122866
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795708628.6914506
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795709106.0639062
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795770806.0476298
+      },
+      {
+        "guild_id": "3105992184",
+        "clan_id": "3105992184",
+        "count": 4,
+        "region": "BD",
+        "at": 1795770927.327452
+      },
+      {
+        "guild_id": "3105995151",
+        "clan_id": "3105995151",
+        "count": 4,
+        "region": "BD",
+        "at": 1795774029.5107825
+      }
+    ]
+  },
+  "jahid": {
+    "username": "jahid",
+    "guilds": [
+      {
+        "guild_id": "3105992184",
+        "clan_id": "3105992184"
+      }
+    ]
+  },
+  "admin": {
+    "password": "1937ddff4f6e16387aee3d7b7ad8ed5acf94b43dde20eb128a2461b18f3931f0",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1795000000
+  },
+  "bijoy123": {
+    "password": "89ea81b9ac90137393905bfdd43b33bea2076db761b50aa0a709851d1241e817",
+    "is_admin": false,
+    "credits": 2020,
+    "guilds": [],
+    "created": 1795877020.5467193
+  },
+  "hxhxh": {
+    "password": "b8eec629a59148d580158f87a373114e25c954932eec66e5323b4c6cceb41620",
+    "is_admin": false,
+    "credits": 0,
+    "guilds": [
+      {
+        "guild_id": "3107736812",
+        "clan_id": "3107736812",
+        "count": 4,
+        "region": "BD",
+        "at": 1795878187.2596679
+      },
+      {
+        "guild_id": "3107736812",
+        "clan_id": "3107736812",
+        "count": 4,
+        "region": "BD",
+        "at": 1795878254.1206858
+      },
+      {
+        "guild_id": "3107736812",
+        "clan_id": "3107736812",
+        "count": 4,
+        "region": "BD",
+        "at": 1795878315.262059
+      },
+      {
+        "guild_id": "3107736812",
+        "clan_id": "3107736812",
+        "count": 4,
+        "region": "BD",
+        "at": 1795878338.6439855
+      },
+      {
+        "guild_id": "3107736812",
+        "clan_id": "3107736812",
+        "count": 4,
+        "region": "BD",
+        "at": 1795878377.3412557
+      }
+    ],
+    "created": 1795877466.49173
+  },
+  "hxudhdhx": {
+    "password": "b8eec629a59148d580158f87a373114e25c954932eec66e5323b4c6cceb41620",
+    "is_admin": false,
+    "credits": 0,
+    "guilds": [
+      {
+        "guild_id": "3107740725",
+        "clan_id": "3107740725",
+        "count": 4,
+        "region": "BD",
+        "at": 1795885918.3768654
+      },
+      {
+        "guild_id": "3107740725",
+        "clan_id": "3107740725",
+        "count": 4,
+        "region": "BD",
+        "at": 1795886081.513995
+      },
+      {
+        "guild_id": "3107740725",
+        "clan_id": "3107740725",
+        "count": 4,
+        "region": "BD",
+        "at": 1795887758.94389
+      },
+      {
+        "guild_id": "3107740725",
+        "clan_id": "3107740725",
+        "count": 4,
+        "region": "BD",
+        "at": 1795888407.4908538
+      },
+      {
+        "guild_id": "3107740725",
+        "clan_id": "3107740725",
+        "count": 4,
+        "region": "BD",
+        "at": 1795888413.6401339
+      }
+    ],
+    "created": 1795885885.2387176
+  },
+  "djdjdh": {
+    "password": "b8eec629a59148d580158f87a373114e25c954932eec66e5323b4c6cceb41620",
+    "is_admin": false,
+    "credits": 20,
+    "guilds": [],
+    "created": 1795890332.5215888
+  },
+  "dydhxbxhxh": {
+    "password": "b8eec629a59148d580158f87a373114e25c954932eec66e5323b4c6cceb41620",
+    "is_admin": false,
+    "credits": 12,
+    "guilds": [
+      {
+        "guild_id": "3107736812",
+        "clan_id": "3107736812",
+        "count": 4,
+        "region": "BD",
+        "at": 1795890439.2588851
+      },
+      {
+        "guild_id": "3107736812",
+        "clan_id": "3107736812",
+        "count": 4,
+        "region": "BD",
+        "at": 1795891165.8165143
+      }
+    ],
+    "created": 1795890404.2641094
+  },
+  "hughjuggg": {
+    "password": "b8eec629a59148d580158f87a373114e25c954932eec66e5323b4c6cceb41620",
+    "is_admin": false,
+    "credits": 12,
+    "guilds": [
+      {
+        "guild_id": "3107736812",
+        "clan_id": "3107736812",
+        "count": 4,
+        "region": "BD",
+        "at": 1795968556.5968387
+      },
+      {
+        "guild_id": "3107740725",
+        "clan_id": "3107740725",
+        "count": 4,
+        "region": "BD",
+        "at": 1795968771.3037996
+      }
+    ],
+    "created": 1795968547.8128924
+  },
+  "ududu": {
+    "password": "b8eec629a59148d580158f87a373114e25c954932eec66e5323b4c6cceb41620",
+    "is_admin": false,
+    "credits": 12,
+    "guilds": [
+      {
+        "guild_id": "3096906503",
+        "clan_id": "3096906503",
+        "count": 4,
+        "region": "BD",
+        "at": 1796035835.3649442
+      },
+      {
+        "guild_id": "3107736812",
+        "clan_id": "3107736812",
+        "count": 4,
+        "region": "BD",
+        "at": 1796035978.5903995
+      }
+    ],
+    "created": 1796035815.3422182
+  },
+  "hdhdhdj": {
+    "password": "b8eec629a59148d580158f87a373114e25c954932eec66e5323b4c6cceb41620",
+    "is_admin": false,
+    "credits": 12,
+    "guilds": [
+      {
+        "guild_id": "3107736812",
+        "clan_id": "3107736812",
+        "count": 4,
+        "region": "BD",
+        "at": 1796039936.7987754
+      },
+      {
+        "guild_id": "3096906503",
+        "clan_id": "3096906503",
+        "count": 4,
+        "region": "BD",
+        "at": 1796040038.4029305
+      }
+    ],
+    "created": 1796039917.9636655
+  },
+  "jdjdjdj": {
+    "password": "b8eec629a59148d580158f87a373114e25c954932eec66e5323b4c6cceb41620",
+    "is_admin": false,
+    "credits": 0,
+    "guilds": [
+      {
+        "guild_id": "3096906503",
+        "clan_id": "3096906503",
+        "count": 4,
+        "region": "BD",
+        "at": 1796040510.923137
+      },
+      {
+        "guild_id": "3107736812",
+        "clan_id": "3107736812",
+        "count": 4,
+        "region": "BD",
+        "at": 1796040570.959468
+      },
+      {
+        "guild_id": "3107740725",
+        "clan_id": "3107740725",
+        "count": 4,
+        "region": "BD",
+        "at": 1796041030.715912
+      },
+      {
+        "guild_id": "3042199333",
+        "clan_id": "3042199333",
+        "count": 4,
+        "region": "IND",
+        "at": 1796042771.0918744
+      },
+      {
+        "guild_id": "3057156658",
+        "clan_id": "3057156658",
+        "count": 4,
+        "region": "IND",
+        "at": 1796043133.1485014
+      }
+    ],
+    "created": 1796040483.7606878
+  },
+  "hdhdhdh": {
+    "password": "b8eec629a59148d580158f87a373114e25c954932eec66e5323b4c6cceb41620",
+    "is_admin": false,
+    "credits": 12,
+    "guilds": [
+      {
+        "guild_id": "3107671715",
+        "clan_id": "3107671715",
+        "count": 4,
+        "region": "BD",
+        "at": 1796043802.2024462
+      },
+      {
+        "guild_id": "3042199333",
+        "clan_id": "3042199333",
+        "count": 4,
+        "region": "IND",
+        "at": 1796043879.4660237
+      }
+    ],
+    "created": 1796043726.6952126
+  },
+  "hdhdhddhdh": {
+    "password": "b8eec629a59148d580158f87a373114e25c954932eec66e5323b4c6cceb41620",
+    "is_admin": false,
+    "credits": 0,
+    "guilds": [
+      {
+        "guild_id": "3099075051",
+        "clan_id": "3099075051",
+        "count": 4,
+        "region": "BD",
+        "at": 1796044281.5733294
+      },
+      {
+        "guild_id": "3107671715",
+        "clan_id": "3107671715",
+        "count": 4,
+        "region": "BD",
+        "at": 1796044382.7949908
+      },
+      {
+        "guild_id": "3107671715",
+        "clan_id": "3107671715",
+        "count": 4,
+        "region": "BD",
+        "at": 1796044468.5777237
+      },
+      {
+        "guild_id": "3107793112",
+        "clan_id": "3107793112",
+        "count": 4,
+        "region": "BD",
+        "at": 1796045722.5715182
+      },
+      {
+        "guild_id": "3107455984",
+        "clan_id": "3107455984",
+        "count": 4,
+        "region": "BD",
+        "at": 1796046305.3008494
+      }
+    ],
+    "created": 1796044189.3599882
+  },
+  "hdhdh": {
+    "password": "b8eec629a59148d580158f87a373114e25c954932eec66e5323b4c6cceb41620",
+    "is_admin": false,
+    "credits": 12,
+    "guilds": [
+      {
+        "guild_id": "3107813617",
+        "clan_id": "3107813617",
+        "count": 4,
+        "region": "BD",
+        "at": 1796048866.8739583
+      },
+      {
+        "guild_id": "3107783062",
+        "clan_id": "3107783062",
+        "count": 4,
+        "region": "BD",
+        "at": 1796049454.0131974
+      }
+    ],
+    "created": 1796048858.0349016
+  },
+  "bijoy83838": {
+    "password": "b8eec629a59148d580158f87a373114e25c954932eec66e5323b4c6cceb41620",
+    "is_admin": false,
+    "credits": 15,
+    "guilds": [
+      {
+        "guild_id": "3107740725",
+        "clan_id": "3107740725",
+        "count": 1,
+        "region": "BD",
+        "at": 1796053931.2244675
+      },
+      {
+        "guild_id": "3107740725",
+        "clan_id": "3107740725",
+        "count": 4,
+        "region": "BD",
+        "at": 1796053984.112274
+      }
+    ],
+    "created": 1796053887.610967
+  },
+  "jdjdjdh": {
+    "password": "0cf39fa76c0a0ea1aebcb84b8c898001c589ec7fac6d48a98241e010d4c61ded",
+    "is_admin": false,
+    "credits": 16,
+    "guilds": [
+      {
+        "guild_id": "154545446",
+        "clan_id": "154545446",
+        "count": 4,
+        "region": "BD",
+        "at": 1796089693.5094838
+      }
+    ],
+    "created": 1796089686.6455185
+  },
+  "udiejdj": {
+    "password": "0cf39fa76c0a0ea1aebcb84b8c898001c589ec7fac6d48a98241e010d4c61ded",
+    "is_admin": false,
+    "credits": 16,
+    "guilds": [
+      {
+        "guild_id": "3107736812",
+        "clan_id": "3107736812",
+        "count": 4,
+        "region": "BD",
+        "at": 1796501349.1177895
+      }
+    ],
+    "created": 1796501322.3545668
+  }
+}
